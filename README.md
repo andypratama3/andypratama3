@@ -384,14 +384,6 @@ Open-source **Chen-notation** ERD generator from structured input.
 
 <br/>
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=andypratama3&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=4&margin-h=4)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&hide_border=true&bg_color=00000000&color=C084FC&line=A855F7&point=C084FC&area=true&area_color=7C3AED)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<br/>
-
 ![Snake animation](https://raw.githubusercontent.com/andypratama3/andypratama3/output/github-contribution-grid-snake.svg)
 
 </div>
