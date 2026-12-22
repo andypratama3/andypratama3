@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/hero-glass.svg" alt="Andy Pratama — Software Engineer" width="100%" />
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=1A56DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;Web+%C2%B7+Mobile+%C2%B7+AI+Integrations;Building+systems+that+last." alt="Typing SVG" />
 
 <br/>
