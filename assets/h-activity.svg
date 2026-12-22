@@ -29,14 +29,17 @@
   <rect x="2" y="4" width="816" height="60" rx="22" fill="url(#bgx_h_activity)"/>
   <g clip-path="url(#clip_h_activity)">
     <circle cx="60" cy="18" r="52" fill="#7C3AED" opacity="0.9" filter="url(#b_h_activity)">
-      <animate attributeName="cx" values="60;110;60" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.9;0.65;0.9" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="60;110;60" dur="9s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.6;0.9" dur="6s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#7C3AED;#c084fc;#7C3AED" dur="10s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
     <circle cx="150" cy="72" r="46" fill="#c084fc" opacity="0.8" filter="url(#b_h_activity)">
-      <animate attributeName="cy" values="72;50;72" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="72;46;72" dur="8s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#c084fc;#7C3AED;#c084fc" dur="11s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
     <circle cx="760" cy="40" r="44" fill="#c084fc" opacity="0.6" filter="url(#b_h_activity)">
-      <animate attributeName="cx" values="760;700;760" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="760;700;760" dur="12s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.85;0.6" dur="7s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
   </g>
   <g filter="url(#d_h_activity)">
