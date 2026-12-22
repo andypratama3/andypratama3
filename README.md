@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=1A56DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer;Laravel+%C2%B7+Next.js+%C2%B7+React.js+%C2%B7+PHP+8;Building+systems+that+last." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=1A56DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;Web+%C2%B7+Mobile+%C2%B7+AI+Integrations;Building+systems+that+last." alt="Typing SVG" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ## About
 
-I build **production-grade web applications** that solve real operational problems — not prototypes, not tutorials, not toy projects. Systems that handle billing for 1,000+ students, government portals serving 3,000 monthly visitors, and multi-tenant backends used in daily commercial operations.
+I build **production-grade web and mobile applications** that solve real operational problems — not prototypes, not tutorials, not toy projects. Systems that handle billing for 1,000+ students, government portals serving 3,000 monthly visitors, and multi-tenant backends used in daily commercial operations.
 
 My work is measured by outcomes: administrative workload reduced, page loads faster, security hardened, and data accurate. Every project I ship has quantified results.
 
@@ -67,6 +67,15 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white)
+
+**Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift_%2F_iOS-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin_%2F_Android-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00C4B4?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Database**
 
@@ -85,6 +94,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 ![Claude API](https://img.shields.io/badge/Anthropic_Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Midtrans](https://img.shields.io/badge/Midtrans-003C77?style=for-the-badge&logo=stripe&logoColor=white)
+![Xendit](https://img.shields.io/badge/Xendit_Escrow-5A4FE3?style=for-the-badge&logo=xendit&logoColor=white)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
 </div>
@@ -195,6 +205,58 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 </details>
 
 <details>
+<summary><strong>🤝 Tandem — Brand × KOL Collaboration Marketplace (Escrow)</strong></summary>
+
+<br/>
+
+**Role:** Author & Lead Developer &nbsp;|&nbsp; [GitHub Repo](https://github.com/andypratama3/collabee)
+
+**What it does:** A two-sided marketplace where brands publish campaigns and KOLs/creators apply or get invited, then negotiate, sign an agreement, and have payment held in **escrow** until the content is approved — removing the trust gap between brands and creators.
+
+**Key features:**
+- 💸 Full escrow flow via **Xendit** — invoice, hold, disbursement, and webhook reconciliation
+- 💬 Real-time negotiation & notifications via **Laravel Reverb + Echo** (WebSocket)
+- 📝 Agreement signing workflow with status-driven state machine
+- 🔐 Role-based access for brand and creator sides
+
+**Stack:** `Laravel 12` `PHP 8.2` `Livewire 3` `Alpine.js` `Tailwind CSS 4` `MySQL` `Redis` `Laravel Reverb` `Xendit` `Vite`
+
+</details>
+
+<details>
+<summary><strong>🎓 Sakolentra — School SaaS Platform + Flutter Mobile App</strong></summary>
+
+<br/>
+
+**Role:** Author & Lead Developer &nbsp;|&nbsp; [Backend Repo](https://github.com/andypratama3/Sakolentra)
+
+**What it does:** A school platform with a Laravel API backend and a cross-platform **Flutter** companion app for parents and teachers. Built on a clean, feature-first architecture with a disciplined API contract.
+
+**Engineering highlights:**
+- 🧱 **Clean architecture** (feature-first) — 114 Dart files, strict `core`/`features` boundaries
+- ⚙️ `flutter_riverpod` + code generation for state & DI, `go_router` with auth redirects
+- 🧩 Immutable models via `freezed` + `json_serializable`; functional error handling with `fpdart` (`Either<Failure, T>`)
+- 🔒 Secure token storage (`flutter_secure_storage`) against a Sanctum-token API with a typed `{ success, data, message, code }` envelope
+- 🌐 i18n (ID/EN), `very_good_analysis` lint, unit tests with `mocktail`
+
+**Stack:** `Flutter` `Dart` `Riverpod` `go_router` `freezed` `dio` `fpdart` &nbsp;·&nbsp; `Laravel` `PHP 8` `Sanctum` `MySQL`
+
+</details>
+
+<details>
+<summary><strong>🏢 Multi-Tenant ERP — Modular Business Operations Backend</strong></summary>
+
+<br/>
+
+**Role:** Author & Lead Developer &nbsp;|&nbsp; [GitHub Repo](https://github.com/andypratama3/multi-tenant-erp)
+
+**What it does:** A multi-tenant ERP backend built on Laravel, isolating each tenant's data while sharing a common modular codebase for business operations.
+
+**Stack:** `Laravel` `PHP 8` `MySQL` `Multi-tenancy` `RBAC`
+
+</details>
+
+<details>
 <summary><strong>🛠️ ERD Generator — Chen Notation (Open Source)</strong></summary>
 
 <br/>
@@ -219,11 +281,24 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=andypratama3&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=1A56DB&icon_color=1A56DB&text_color=4b5563&hide_title=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andypratama3&layout=compact&hide_border=true&langs_count=8&title_color=1A56DB&text_color=4b5563&hide=css,scss,html" alt="Top Languages" />
+
+<br/>
+
 [![GitHub Streak](https://streak-stats.demolab.com?user=andypratama3&theme=default&hide_border=true&ring=1A56DB&fire=1A56DB&currStreakLabel=1A56DB)](https://git.io/streak-stats)
 
 <br/>
 
+[![Trophies](https://github-profile-trophy.vercel.app/?username=andypratama3&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=4&margin-h=4)](https://github.com/ryo-ma/github-profile-trophy)
+
+<br/>
+
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&theme=minimal&hide_border=true&color=1A56DB&line=1A56DB&point=1A56DB&area=true&area_color=e8f0fe)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+<br/>
+
+![Snake animation](https://raw.githubusercontent.com/andypratama3/andypratama3/output/github-contribution-grid-snake.svg)
 
 </div>
 
