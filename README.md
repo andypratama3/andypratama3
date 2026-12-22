@@ -4,24 +4,28 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=1A56DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;Web+%C2%B7+Mobile+%C2%B7+AI+Integrations;Building+systems+that+last." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer+%C2%B7+Web+%C2%B7+Mobile+%C2%B7+AI;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;I+ship+systems+that+run+in+production." alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-andypratama3-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andypratama3)
-[![Portfolio](https://img.shields.io/badge/Portfolio-andypratama.studio-1A56DB?style=for-the-badge&logo=safari&logoColor=white)](https://andypratama.studio)
-[![Email](https://img.shields.io/badge/Email-andypratama1211-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andypratama1211@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282217160075)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andypratama3-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andypratama3)
+[![Portfolio](https://img.shields.io/badge/Portfolio-andypratama.studio-9333EA?style=for-the-badge&logo=safari&logoColor=white)](https://andypratama.studio)
+[![Email](https://img.shields.io/badge/Email-andypratama1211-C026D3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andypratama1211@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-A855F7?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6282217160075)
 
-![Profile Views](https://komarev.com/ghpvc/?username=andypratama3&style=for-the-badge&color=1A56DB&label=PROFILE+VIEWS)
+<br/>
+
+<img src="./assets/stats-glass.svg" alt="Key metrics: 3+ years, 1,000+ students served, 99.9% uptime, 90+ Lighthouse" width="100%" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=andypratama3&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
 
 </div>
 
----
+<br/>
 
-## About
+<img src="./assets/h-about.svg" alt="About" width="60%" />
 
-I build **production-grade web and mobile applications** that solve real operational problems — not prototypes, not tutorials, not toy projects. Systems that handle billing for 1,000+ students, government portals serving 3,000 monthly visitors, and multi-tenant backends used in daily commercial operations.
+I build **production-grade web and mobile applications** that solve real operational problems — not prototypes, not tutorials, not toy projects. Systems that handle billing for 1,000+ students, government portals serving ~3,000 monthly visitors, and multi-tenant backends used in daily commercial operations.
 
 My work is measured by outcomes: administrative workload reduced, page loads faster, security hardened, and data accurate. Every project I ship has quantified results.
 
@@ -29,30 +33,30 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 > 💻 Coding foundation built **since 2019** through formal vocational training and continuous self-development.
 > 📍 Based in **Samarinda, Indonesia** — UTC+8 — open to full remote and relocation.
 
----
+<br/>
 
-## Proven Results
+<img src="./assets/h-impact.svg" alt="Proven Impact" width="60%" />
 
 <div align="center">
 
-| Metric | Result | Project |
-|:-------|:------:|---------|
-| 🔧 Admin workload reduction | **70%** | SD Muhammadiyah 3 — automated billing system |
-| ⚡ Page load improvement | **70%+** | v1 → v2 re-architecture (3–5s → under 1s) |
-| 🏆 Lighthouse Score | **90+** | All four categories — Performance, A11y, SEO, BP |
-| 📈 Organic impressions (3 months) | **4,471** | Post-launch SEO — 167 clicks, 3.5% CTR |
-| 🟢 System uptime | **99.9%** | Cloudflare edge — 200+ global CDN locations |
-| 🎟️ Ticket sales increase | **45%** | Koetai Mahkota Soundline — checkout UX optimization |
-| ✅ Data accuracy | **99%** | Karta Spa — multi-layer validation & deduplication |
-| 📍 Attendance reliability | **99.5%** | Geofencing system — Google Earth KML data |
-| 🔒 Security Rating | **Grade A+** | Two independent production environments |
-| 💳 Digital payment adoption | **70%+** | Parent adoption in first month of launch |
+| Metric | Result | Where |
+|:-------|:------:|:------|
+| 🔧 Admin workload reduction | **70%** | SD Muhammadiyah 3 — automated billing |
+| ⚡ Page load improvement | **70%+** | v1 → v2 re-architecture (3–5s → &lt;1s) |
+| 🏆 Lighthouse score | **90+** | All four categories — Perf · A11y · SEO · BP |
+| 📈 Organic impressions (3 mo.) | **4,471** | Post-launch SEO — 167 clicks · 3.5% CTR |
+| 🟢 System uptime | **99.9%** | Cloudflare edge — 200+ global PoPs |
+| 🎟️ Ticket sales increase | **45%** | Koetai Mahkota Soundline — checkout UX |
+| ✅ Data accuracy | **99%** | Karta Spa — multi-layer validation |
+| 📍 Attendance reliability | **99.5%** | Geofencing — Google Earth KML |
+| 🔒 Security rating | **Grade A+** | Two independent production environments |
+| 💳 Digital payment adoption | **70%+** | Parent adoption in month one |
 
 </div>
 
----
+<br/>
 
-## Tech Stack
+<img src="./assets/h-stack.svg" alt="Tech Stack" width="60%" />
 
 <div align="center">
 
@@ -79,12 +83,13 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift_%2F_iOS-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin_%2F_Android-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-00C4B4?style=for-the-badge&logo=flutter&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **DevOps & Cloud**
 
@@ -93,6 +98,13 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+**Quality & Testing**
+
+![PHPUnit](https://img.shields.io/badge/PHPUnit-3776AB?style=for-the-badge&logo=php&logoColor=white)
+![PHPStan](https://img.shields.io/badge/PHPStan-4F5D95?style=for-the-badge&logo=php&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 
 **AI & Integrations**
 
@@ -103,11 +115,26 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 </div>
 
-*Angka dan klaim teknis di bawah sudah diverifikasi langsung terhadap codebase (audit opencode, Agustus 2026) — bukan perkiraan.*
+<br/>
 
----
+<img src="./assets/h-craft.svg" alt="How I Build" width="60%" />
 
-## Selected Projects
+<div align="center">
+
+| Principle | In practice |
+|:----------|:------------|
+| 🧱 **Clean architecture** | Feature-first boundaries (`core` / `features`), immutable models (`freezed`), functional error handling (`fpdart` `Either<Failure, T>`) |
+| 🧪 **Tested, not assumed** | 1,000+ PHPUnit tests on the flagship app · Playwright E2E for critical flows · `mocktail` + `very_good_analysis` on Flutter |
+| 🔍 **Static analysis in CI** | PHPStan at **0 errors**, enforced on every push via GitHub Actions |
+| 📡 **Real-time by design** | WebSocket dashboards & chat with Laravel Reverb + Echo |
+| 🤖 **AI that ships** | Claude API with streaming + tool use, graceful model fallback |
+| 🚀 **Production delivery** | Dockerized, Kubernetes-ready (Kustomize overlays + HPA), Cloudflare edge, Sentry monitoring |
+
+</div>
+
+<br/>
+
+<img src="./assets/h-projects.svg" alt="Selected Projects" width="60%" />
 
 <details>
 <summary><strong>🏫 ProductSchool — Enterprise School Management System with AI</strong></summary>
@@ -153,7 +180,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 |:----------|:---------:|:---------:|
 | Architecture | Monolithic Laravel Blade | Headless Next.js 14 + Laravel 10 API |
 | Page load time | 3–5 seconds | **Under 1 second** |
-| Lighthouse Score | Not measured | **90+ all categories** |
+| Lighthouse score | Not measured | **90+ all categories** |
 | CDN | Single VPS | Cloudflare 200+ edge locations |
 | Uptime | Standard | **99.9%** |
 
@@ -164,17 +191,41 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 </details>
 
 <details>
-<summary><strong>🧖 Karta Spa — Integrated Spa & F&B Management System</strong></summary>
+<summary><strong>🤝 Tandem — Brand × KOL Collaboration Marketplace (Escrow)</strong></summary>
 
 <br/>
 
-**Role:** Backend Developer (Freelance)
+**Role:** Author & Lead Developer &nbsp;|&nbsp; [GitHub Repo](https://github.com/andypratama3/collabee)
 
-**What it does:** Multi-tenant backend for integrated Spa service operations and F&B management. Handles booking, real-time recipe-based inventory deduction, financial reporting, biometric HR integration, and RBAC across 6 operational roles.
+**What it does:** A two-sided marketplace where brands publish campaigns and KOLs/creators apply or get invited, then negotiate, sign an agreement, and have payment held in **escrow** until the content is approved — removing the trust gap between brands and creators.
 
-**Key results:** 99% data accuracy · Automated payroll · Zero manual payroll reconciliation errors
+**Key features:**
+- 💸 Full escrow flow via **Xendit** (`xendit-php` ^7) — invoice, hold, disbursement, webhook reconciliation
+- 💬 Real-time negotiation & notifications via **Laravel Reverb + Echo** (WebSocket)
+- 📝 Agreement signing workflow with a status-driven state machine
+- 🔐 Role-based access for brand and creator sides · 18 test suites
 
-**Stack:** `Laravel 11` `PHP 8` `Livewire` `MySQL` `Spatie Permission` `Fingerspot Biometric API` `Redis`
+**Stack:** `Laravel 12` `PHP 8.2` `Livewire 3` `Alpine.js` `Tailwind CSS 4` `MySQL` `Redis` `Laravel Reverb` `Xendit` `Vite`
+
+</details>
+
+<details>
+<summary><strong>🎓 Sakolentra — School SaaS Platform + Flutter Mobile App</strong></summary>
+
+<br/>
+
+**Role:** Author & Lead Developer &nbsp;|&nbsp; [Backend Repo](https://github.com/andypratama3/Sakolentra)
+
+**What it does:** A school platform with a Laravel API backend and a cross-platform **Flutter** companion app for parents and teachers. Built on a clean, feature-first architecture with a disciplined API contract.
+
+**Engineering highlights:**
+- 🧱 **Clean architecture** (feature-first) — 114 Dart files, strict `core` / `features` boundaries
+- ⚙️ `flutter_riverpod` + code generation for state & DI, `go_router` with auth redirects
+- 🧩 Immutable models via `freezed` + `json_serializable`; functional error handling with `fpdart` (`Either<Failure, T>`)
+- 🔒 Secure token storage (`flutter_secure_storage`) against a Sanctum-token API with a typed `{ success, data, message, code }` envelope
+- 🌐 i18n (ID / EN), `very_good_analysis` lint, unit tests with `mocktail`
+
+**Stack:** `Flutter` `Dart` `Riverpod` `go_router` `freezed` `dio` `fpdart` &nbsp;·&nbsp; `Laravel` `PHP 8` `Sanctum` `MySQL`
 
 </details>
 
@@ -194,6 +245,21 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 </details>
 
 <details>
+<summary><strong>🧖 Karta Spa — Integrated Spa & F&B Management System</strong></summary>
+
+<br/>
+
+**Role:** Backend Developer (Freelance)
+
+**What it does:** Multi-branch backend for integrated Spa service operations and F&B management. Handles booking, real-time recipe-based inventory deduction, financial reporting, biometric HR integration, and RBAC across 6 operational roles.
+
+**Key results:** 99% data accuracy · Automated payroll · Zero manual payroll reconciliation errors
+
+**Stack:** `Laravel 11` `PHP 8` `Livewire` `MySQL` `Spatie Permission` `Fingerspot Biometric API` `Redis`
+
+</details>
+
+<details>
 <summary><strong>🎵 Koetai Mahkota Soundline — Event & Ticketing Platform</strong></summary>
 
 <br/>
@@ -205,58 +271,6 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 **Key results:** **45% increase** in online ticket sales · Delivered ahead of deadline · Zero critical bugs in production
 
 **Stack:** `Laravel 10` `PHP 8` `MySQL` `Midtrans` `Tailwind CSS`
-
-</details>
-
-<details>
-<summary><strong>🤝 Tandem — Brand × KOL Collaboration Marketplace (Escrow)</strong></summary>
-
-<br/>
-
-**Role:** Author & Lead Developer &nbsp;|&nbsp; [GitHub Repo](https://github.com/andypratama3/collabee)
-
-**What it does:** A two-sided marketplace where brands publish campaigns and KOLs/creators apply or get invited, then negotiate, sign an agreement, and have payment held in **escrow** until the content is approved — removing the trust gap between brands and creators.
-
-**Key features:**
-- 💸 Full escrow flow via **Xendit** — invoice, hold, disbursement, and webhook reconciliation
-- 💬 Real-time negotiation & notifications via **Laravel Reverb + Echo** (WebSocket)
-- 📝 Agreement signing workflow with status-driven state machine
-- 🔐 Role-based access for brand and creator sides
-
-**Stack:** `Laravel 12` `PHP 8.2` `Livewire 3` `Alpine.js` `Tailwind CSS 4` `MySQL` `Redis` `Laravel Reverb` `Xendit` `Vite`
-
-</details>
-
-<details>
-<summary><strong>🎓 Sakolentra — School SaaS Platform + Flutter Mobile App</strong></summary>
-
-<br/>
-
-**Role:** Author & Lead Developer &nbsp;|&nbsp; [Backend Repo](https://github.com/andypratama3/Sakolentra)
-
-**What it does:** A school platform with a Laravel API backend and a cross-platform **Flutter** companion app for parents and teachers. Built on a clean, feature-first architecture with a disciplined API contract.
-
-**Engineering highlights:**
-- 🧱 **Clean architecture** (feature-first) — 114 Dart files, strict `core`/`features` boundaries
-- ⚙️ `flutter_riverpod` + code generation for state & DI, `go_router` with auth redirects
-- 🧩 Immutable models via `freezed` + `json_serializable`; functional error handling with `fpdart` (`Either<Failure, T>`)
-- 🔒 Secure token storage (`flutter_secure_storage`) against a Sanctum-token API with a typed `{ success, data, message, code }` envelope
-- 🌐 i18n (ID/EN), `very_good_analysis` lint, unit tests with `mocktail`
-
-**Stack:** `Flutter` `Dart` `Riverpod` `go_router` `freezed` `dio` `fpdart` &nbsp;·&nbsp; `Laravel` `PHP 8` `Sanctum` `MySQL`
-
-</details>
-
-<details>
-<summary><strong>🏢 Multi-Tenant ERP — Modular Business Operations Backend</strong></summary>
-
-<br/>
-
-**Role:** Author & Lead Developer &nbsp;|&nbsp; [GitHub Repo](https://github.com/andypratama3/multi-tenant-erp)
-
-**What it does:** A multi-tenant ERP backend built on Laravel, isolating each tenant's data while sharing a common modular codebase for business operations.
-
-**Stack:** `Laravel` `PHP 8` `MySQL` `Multi-tenancy` `RBAC`
 
 </details>
 
@@ -273,24 +287,24 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 </details>
 
----
+<br/>
 
-## GitHub Activity
+<img src="./assets/h-activity.svg" alt="GitHub Activity" width="60%" />
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/andypratama3?style=for-the-badge&logo=github&label=Followers&color=1A56DB&labelColor=1A56DB&logoColor=white)
-![Stars](https://img.shields.io/github/stars/andypratama3?style=for-the-badge&logo=github&label=Total%20Stars&color=1A56DB&labelColor=1A56DB&logoColor=white&affiliations=OWNER)
-![Profile Views](https://komarev.com/ghpvc/?username=andypratama3&style=for-the-badge&color=1A56DB&label=PROFILE+VIEWS&abbreviated=true)
+![Followers](https://img.shields.io/github/followers/andypratama3?style=for-the-badge&logo=github&label=Followers&color=7C3AED&labelColor=7C3AED&logoColor=white)
+![Stars](https://img.shields.io/github/stars/andypratama3?style=for-the-badge&logo=github&label=Total%20Stars&color=7C3AED&labelColor=7C3AED&logoColor=white&affiliations=OWNER)
+![Profile Views](https://komarev.com/ghpvc/?username=andypratama3&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS&abbreviated=true)
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=andypratama3&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=1A56DB&icon_color=1A56DB&text_color=4b5563&hide_title=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andypratama3&layout=compact&hide_border=true&langs_count=8&title_color=1A56DB&text_color=4b5563&hide=css,scss,html" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=andypratama3&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=7C3AED&icon_color=A855F7&text_color=4b5563&hide_title=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andypratama3&layout=compact&hide_border=true&langs_count=8&title_color=7C3AED&text_color=4b5563&hide=css,scss,html" alt="Top Languages" />
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=andypratama3&theme=default&hide_border=true&ring=1A56DB&fire=1A56DB&currStreakLabel=1A56DB)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=andypratama3&theme=default&hide_border=true&ring=7C3AED&fire=A855F7&currStreakLabel=7C3AED)](https://git.io/streak-stats)
 
 <br/>
 
@@ -298,7 +312,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&theme=minimal&hide_border=true&color=1A56DB&line=1A56DB&point=1A56DB&area=true&area_color=e8f0fe)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&theme=react&hide_border=true&bg_color=ffffff&color=7C3AED&line=A855F7&point=7C3AED&area=true&area_color=f3edff)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br/>
 
@@ -306,33 +320,33 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 </div>
 
----
+<br/>
 
-## Currently
+<img src="./assets/h-contact.svg" alt="Let's Build Together" width="60%" />
 
 ```text
 Status        Open to full-time remote, contract, and freelance
 Location      Samarinda, Indonesia — UTC+8
-Timezone      Available for overlap with CET, EST, PST
+Timezone      Comfortable overlapping with CET, EST, PST
 Education     D4 Software Engineering, Politeknik Pertanian Negeri Samarinda
 Graduation    Expected September 2026
 Schedule      Flexible classes — does not conflict with full-time employment
-Languages     Indonesian (native) · English (Limited Working)
+Languages     Indonesian (native) · English (limited working proficiency)
 ```
-
----
 
 <div align="center">
 
-**andypratama1211@gmail.com &nbsp;**
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andypratama3)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-1A56DB?style=for-the-badge&logo=safari&logoColor=white)](https://andypratama.studio)
+**andypratama1211@gmail.com**
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andypratama3)
+[![Portfolio](https://img.shields.io/badge/View_Portfolio-9333EA?style=for-the-badge&logo=safari&logoColor=white)](https://andypratama.studio)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andypratama3)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andypratama3_/)
+[![Instagram](https://img.shields.io/badge/Instagram-C026D3?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andypratama3_/)
 
 <br/>
 
-*"Build things that work. Ship things that matter."*
+*“Build things that work. Ship things that matter.”*
 
 </div>

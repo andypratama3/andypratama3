@@ -1,0 +1,42 @@
+<svg width="900" height="130" viewBox="0 0 900 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Key metrics">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="900" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a0b2e"/><stop offset="1" stop-color="#120722"/>
+    </linearGradient>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="sb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="sd" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.4"/></filter>
+    <clipPath id="c0"><rect x="6" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="c1"><rect x="236" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="466" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="c3"><rect x="696" y="10" width="198" height="110" rx="24"/></clipPath>
+  </defs>
+  <rect width="900" height="130" rx="26" fill="url(#sbg)"/>
+  <g font-family="'SF Pro Display','Helvetica Neue',Arial,sans-serif">
+    <g clip-path="url(#c0)"><circle cx="60" cy="18" r="48" fill="#7c3aed" opacity="0.9" filter="url(#sb)"/></g>
+    <g filter="url(#sd)"><rect x="6" y="10" width="206" height="110" rx="24" fill="url(#sg)" stroke="#ffffff" stroke-opacity="0.22"/></g>
+    <text x="109" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#num)" letter-spacing="-1">3+ yrs</text>
+    <text x="109" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#cbb8e6">Client engagements</text>
+
+    <g clip-path="url(#c1)"><circle cx="290" cy="18" r="48" fill="#a855f7" opacity="0.9" filter="url(#sb)"/></g>
+    <g filter="url(#sd)"><rect x="236" y="10" width="206" height="110" rx="24" fill="url(#sg)" stroke="#ffffff" stroke-opacity="0.22"/></g>
+    <text x="339" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#num)" letter-spacing="-1">1,000+</text>
+    <text x="339" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#cbb8e6">Students served</text>
+
+    <g clip-path="url(#c2)"><circle cx="520" cy="18" r="48" fill="#6366f1" opacity="0.9" filter="url(#sb)"/></g>
+    <g filter="url(#sd)"><rect x="466" y="10" width="206" height="110" rx="24" fill="url(#sg)" stroke="#ffffff" stroke-opacity="0.22"/></g>
+    <text x="569" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#num)" letter-spacing="-1">99.9%</text>
+    <text x="569" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#cbb8e6">Production uptime</text>
+
+    <g clip-path="url(#c3)"><circle cx="750" cy="18" r="48" fill="#d946ef" opacity="0.9" filter="url(#sb)"/></g>
+    <g filter="url(#sd)"><rect x="696" y="10" width="198" height="110" rx="24" fill="url(#sg)" stroke="#ffffff" stroke-opacity="0.22"/></g>
+    <text x="795" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#num)" letter-spacing="-1">90+</text>
+    <text x="795" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#cbb8e6">Lighthouse (all cats)</text>
+  </g>
+</svg>

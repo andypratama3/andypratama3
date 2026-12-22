@@ -1,0 +1,43 @@
+<svg width="820" height="68" viewBox="0 0 820 68" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Proven Impact">
+  <defs>
+    <linearGradient id="bgx_h_impact" x1="0" y1="0" x2="820" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a0b2e"/>
+      <stop offset="1" stop-color="#120722"/>
+    </linearGradient>
+    <linearGradient id="g_h_impact" x1="0" y1="0" x2="820" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="c_h_impact" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="sheen_h_impact" x1="0" y1="0" x2="240" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="b_h_impact" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="d_h_impact" x="-10%" y="-20%" width="120%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#000000" flood-opacity="0.4"/></filter>
+    <clipPath id="clip_h_impact"><rect x="2" y="4" width="816" height="60" rx="22"/></clipPath>
+  </defs>
+  <rect x="2" y="4" width="816" height="60" rx="22" fill="url(#bgx_h_impact)"/>
+  <g clip-path="url(#clip_h_impact)">
+    <circle cx="60" cy="18" r="52" fill="#7C3AED" opacity="0.9" filter="url(#b_h_impact)"/>
+    <circle cx="150" cy="72" r="46" fill="#6366f1" opacity="0.8" filter="url(#b_h_impact)"/>
+    <circle cx="760" cy="40" r="44" fill="#6366f1" opacity="0.6" filter="url(#b_h_impact)"/>
+  </g>
+  <g filter="url(#d_h_impact)">
+    <rect x="2" y="4" width="816" height="60" rx="22" fill="url(#g_h_impact)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.3"/>
+  </g>
+  <path d="M26 5 H300 v7 H16 a12 12 0 0 1 10 -7 Z" fill="url(#sheen_h_impact)" opacity="0.6"/>
+  <!-- icon chip -->
+  <rect x="18" y="12" width="44" height="44" rx="14" fill="url(#c_h_impact)"/>
+  <rect x="18" y="12" width="44" height="44" rx="14" fill="#ffffff" opacity="0.12"/>
+  <g transform="translate(40,34)" stroke="#ffffff" fill="#ffffff"><path d="M-11 9 L-4 -1 L2 4 L11 -9" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 -9 H11 V-2" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <!-- title -->
+  <text x="78" y="42" font-family="'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" fill="#f3e8ff" letter-spacing="-0.4">Proven Impact</text>
+  <!-- accent dots right -->
+  <circle cx="790" cy="34" r="4" fill="#e9d5ff" opacity="0.95"/>
+  <circle cx="776" cy="34" r="4" fill="#6366f1" opacity="0.85"/>
+  <circle cx="762" cy="34" r="4" fill="#6366f1" opacity="0.45"/>
+</svg>
