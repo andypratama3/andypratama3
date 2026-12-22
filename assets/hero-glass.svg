@@ -39,16 +39,20 @@
     <circle cx="160" cy="60" r="130" fill="#7c3aed" opacity="0.85" filter="url(#blurSoft)">
       <animate attributeName="cx" values="160;220;160" dur="11s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="60;90;60" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="130;150;130" dur="7s" repeatCount="indefinite"/>
     </circle>
     <circle cx="780" cy="250" r="160" fill="#d946ef" opacity="0.70" filter="url(#blurSoft)">
       <animate attributeName="cx" values="780;720;780" dur="13s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.70;0.9;0.70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="160;185;160" dur="9s" repeatCount="indefinite"/>
     </circle>
     <circle cx="500" cy="20" r="120" fill="#4f46e5" opacity="0.65" filter="url(#blurSoft)">
       <animate attributeName="cx" values="500;560;500" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0.85;0.65" dur="10s" repeatCount="indefinite"/>
     </circle>
     <circle cx="860" cy="80" r="95" fill="#a855f7" opacity="0.65" filter="url(#blurSoft)">
       <animate attributeName="cy" values="80;140;80" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="95;120;95" dur="8s" repeatCount="indefinite"/>
     </circle>
   </g>
 
@@ -71,10 +75,10 @@
 
   <!-- glass pills -->
   <g font-family="'SF Pro Text','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#f3e8ff">
-    <g><rect x="66" y="202" width="92" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"/><text x="112" y="224" text-anchor="middle">Laravel</text></g>
-    <g><rect x="166" y="202" width="92" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"/><text x="212" y="224" text-anchor="middle">Next.js</text></g>
-    <g><rect x="266" y="202" width="88" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"/><text x="310" y="224" text-anchor="middle">Flutter</text></g>
-    <g><rect x="362" y="202" width="78" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"/><text x="401" y="224" text-anchor="middle">PHP 8</text></g>
+    <g><rect x="66" y="202" width="92" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"><animate attributeName="stroke-opacity" values="0.22;0.7;0.22" dur="4s" begin="0s" repeatCount="indefinite"/></rect><text x="112" y="224" text-anchor="middle">Laravel</text></g>
+    <g><rect x="166" y="202" width="92" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"><animate attributeName="stroke-opacity" values="0.22;0.7;0.22" dur="4s" begin="1s" repeatCount="indefinite"/></rect><text x="212" y="224" text-anchor="middle">Next.js</text></g>
+    <g><rect x="266" y="202" width="88" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"><animate attributeName="stroke-opacity" values="0.22;0.7;0.22" dur="4s" begin="2s" repeatCount="indefinite"/></rect><text x="310" y="224" text-anchor="middle">Flutter</text></g>
+    <g><rect x="362" y="202" width="78" height="34" rx="17" fill="url(#pill)" stroke="#ffffff" stroke-opacity="0.22"><animate attributeName="stroke-opacity" values="0.22;0.7;0.22" dur="4s" begin="3s" repeatCount="indefinite"/></rect><text x="401" y="224" text-anchor="middle">PHP 8</text></g>
   </g>
 
   <!-- status pill with blinking live dot -->
