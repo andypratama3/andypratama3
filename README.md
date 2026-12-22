@@ -136,6 +136,82 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <img src="./assets/h-projects.svg" alt="Selected Projects" width="60%" />
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏫 ProductSchool
+Enterprise school platform with **AI report cards**, real-time WebSocket dashboard & K8s deploy.
+<br/>`Laravel 12` · `Next.js 14` · `Kubernetes`
+<br/>[Repo](https://github.com/andypratama3/ProductsSchool) · [Live](https://sdmuhammadiyah3smd.cloud/dashboard)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🤝 Tandem
+Brand × KOL marketplace with **Xendit escrow** & real-time negotiation.
+<br/>`Laravel 12` · `Livewire 3` · `Reverb`
+<br/>[Repo](https://github.com/andypratama3/collabee)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎓 Sakolentra
+School SaaS + **Flutter** app on clean, feature-first architecture.
+<br/>`Flutter` · `Riverpod` · `Laravel`
+<br/>[Repo](https://github.com/andypratama3/Sakolentra)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏫 SD Muhammadiyah 3
+School system for **1,000+ students** — v2 re-architecture, <1s loads.
+<br/>`Next.js 14` · `Laravel 10` · `Cloudflare`
+<br/>[Live](https://sdmuhammadiyah3smd.cloud)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏛️ Bappeda Kaltim
+Provincial **government portal** — zero-loss migration, geospatial maps.
+<br/>`Laravel 11` · `Leaflet.js` · `Nginx`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧖 Karta Spa
+Multi-branch Spa & F&B backend — **99% data accuracy**, biometric payroll.
+<br/>`Laravel 11` · `Livewire` · `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎵 Koetai Soundline
+Event & ticketing platform — **+45% sales**, Midtrans checkout.
+<br/>`Laravel 10` · `Midtrans` · `Tailwind`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛠️ ERD Generator
+Open-source **Chen-notation** ERD generator from structured input.
+<br/>`Python` · ⭐ starred
+<br/>[Repo](https://github.com/andypratama3/erd-generator-chen-notation) · [Live](https://website-generate-erd-chen.vercel.app)
+
+</td>
+</tr>
+</table>
+
+<div align="center"><sub><i>▼ Expand any project below for the full engineering breakdown</i></sub></div>
+
+<br/>
+
 <details>
 <summary><strong>🏫 ProductSchool — Enterprise School Management System with AI</strong></summary>
 
@@ -299,12 +375,12 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=andypratama3&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=7C3AED&icon_color=A855F7&text_color=4b5563&hide_title=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andypratama3&layout=compact&hide_border=true&langs_count=8&title_color=7C3AED&text_color=4b5563&hide=css,scss,html" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=andypratama3&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=A855F7&icon_color=C084FC&text_color=9CA3AF&hide_title=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andypratama3&layout=compact&hide_border=true&langs_count=8&bg_color=00000000&title_color=A855F7&text_color=9CA3AF&hide=css,scss,html" alt="Top Languages" />
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=andypratama3&theme=default&hide_border=true&ring=7C3AED&fire=A855F7&currStreakLabel=7C3AED)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=andypratama3&hide_border=true&background=00000000&ring=A855F7&fire=C084FC&currStreakLabel=A855F7&sideLabels=9CA3AF&dates=9CA3AF&stroke=A855F7&currStreakNum=9CA3AF&sideNums=9CA3AF)](https://git.io/streak-stats)
 
 <br/>
 
@@ -312,7 +388,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&theme=react&hide_border=true&bg_color=ffffff&color=7C3AED&line=A855F7&point=7C3AED&area=true&area_color=f3edff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=andypratama3&hide_border=true&bg_color=00000000&color=C084FC&line=A855F7&point=C084FC&area=true&area_color=7C3AED)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br/>
 
