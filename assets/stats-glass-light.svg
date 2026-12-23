@@ -1,0 +1,41 @@
+<svg width="900" height="130" viewBox="0 0 900 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Key metrics">
+  <defs>
+    <linearGradient id="sbgL" x1="0" y1="0" x2="900" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3edff"/><stop offset="1" stop-color="#ece3ff"/>
+    </linearGradient>
+    <linearGradient id="sgL" x1="0" y1="0" x2="0" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="numL" x1="0" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <filter id="sbL" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="sdL" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#7c3aed" flood-opacity="0.18"/></filter>
+    <clipPath id="l0"><rect x="6" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="l1"><rect x="236" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="l2"><rect x="466" y="10" width="206" height="110" rx="24"/></clipPath>
+    <clipPath id="l3"><rect x="696" y="10" width="198" height="110" rx="24"/></clipPath>
+  </defs>
+  <rect width="900" height="130" rx="26" fill="url(#sbgL)"/>
+  <g font-family="'SF Pro Display','Helvetica Neue',Arial,sans-serif">
+    <g clip-path="url(#l0)"><circle cx="60" cy="18" r="48" fill="#7c3aed" opacity="0.55" filter="url(#sbL)"><animate attributeName="cx" values="60;120;60" dur="9s" repeatCount="indefinite"/><animate attributeName="fill" values="#7c3aed;#d946ef;#4f46e5;#06b6d4;#7c3aed" dur="14s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></circle></g>
+    <g filter="url(#sdL)"><rect x="6" y="10" width="206" height="110" rx="24" fill="url(#sgL)" stroke="#ffffff" stroke-opacity="0.7"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="4s" begin="0s" repeatCount="indefinite"/></rect></g>
+    <text x="109" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#numL)" letter-spacing="-1">3+ yrs</text>
+    <text x="109" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#4b4563">Client engagements</text>
+
+    <g clip-path="url(#l1)"><circle cx="290" cy="18" r="48" fill="#a855f7" opacity="0.55" filter="url(#sbL)"><animate attributeName="cy" values="18;52;18" dur="8s" repeatCount="indefinite"/><animate attributeName="fill" values="#ec4899;#a855f7;#3b82f6;#22d3ee;#ec4899" dur="16s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></circle></g>
+    <g filter="url(#sdL)"><rect x="236" y="10" width="206" height="110" rx="24" fill="url(#sgL)" stroke="#ffffff" stroke-opacity="0.7"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="4s" begin="1s" repeatCount="indefinite"/></rect></g>
+    <text x="339" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#numL)" letter-spacing="-1">1,000+</text>
+    <text x="339" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#4b4563">Students served</text>
+
+    <g clip-path="url(#l2)"><circle cx="520" cy="18" r="48" fill="#6366f1" opacity="0.55" filter="url(#sbL)"><animate attributeName="cy" values="18;50;18" dur="9s" repeatCount="indefinite"/><animate attributeName="fill" values="#06b6d4;#7c3aed;#f472b6;#6366f1;#06b6d4" dur="15s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></circle></g>
+    <g filter="url(#sdL)"><rect x="466" y="10" width="206" height="110" rx="24" fill="url(#sgL)" stroke="#ffffff" stroke-opacity="0.7"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="4s" begin="2s" repeatCount="indefinite"/></rect></g>
+    <text x="569" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#numL)" letter-spacing="-1">99.9%</text>
+    <text x="569" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#4b4563">Production uptime</text>
+
+    <g clip-path="url(#l3)"><circle cx="750" cy="18" r="48" fill="#d946ef" opacity="0.55" filter="url(#sbL)"><animate attributeName="cy" values="18;52;18" dur="7.5s" repeatCount="indefinite"/><animate attributeName="fill" values="#a855f7;#22d3ee;#ec4899;#8b5cf6;#a855f7" dur="13s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></circle></g>
+    <g filter="url(#sdL)"><rect x="696" y="10" width="198" height="110" rx="24" fill="url(#sgL)" stroke="#ffffff" stroke-opacity="0.7"><animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="4s" begin="3s" repeatCount="indefinite"/></rect></g>
+    <text x="795" y="68" text-anchor="middle" font-size="40" font-weight="800" fill="url(#numL)" letter-spacing="-1">90+</text>
+    <text x="795" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#4b4563">Lighthouse (all cats)</text>
+  </g>
+</svg>

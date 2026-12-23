@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./assets/hero-glass.svg" alt="Andy Pratama — Software Engineer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-glass-light.svg" />
+  <img src="./assets/hero-glass.svg" alt="Andy Pratama — Software Engineer" width="100%" />
+</picture>
 
 <br/><br/>
 
@@ -15,7 +18,10 @@
 
 <br/>
 
-<img src="./assets/stats-glass.svg" alt="Key metrics: 3+ years, 1,000+ students served, 99.9% uptime, 90+ Lighthouse" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-glass-light.svg" />
+  <img src="./assets/stats-glass.svg" alt="Key metrics: 3+ years, 1,000+ students served, 99.9% uptime, 90+ Lighthouse" width="100%" />
+</picture>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=andypratama3&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
 
@@ -23,7 +29,7 @@
 
 <br/>
 
-<img src="./assets/h-about.svg" alt="About" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-about-light.svg" /><img src="./assets/h-about.svg" alt="About" width="60%" /></picture>
 
 I build **production-grade web and mobile applications** that solve real operational problems — not prototypes, not tutorials, not toy projects. Systems that handle billing for 1,000+ students, government portals serving ~3,000 monthly visitors, and multi-tenant backends used in daily commercial operations.
 
@@ -35,7 +41,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-<img src="./assets/h-impact.svg" alt="Proven Impact" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-impact-light.svg" /><img src="./assets/h-impact.svg" alt="Proven Impact" width="60%" /></picture>
 
 <div align="center">
 
@@ -56,7 +62,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-<img src="./assets/h-stack.svg" alt="Tech Stack" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-stack-light.svg" /><img src="./assets/h-stack.svg" alt="Tech Stack" width="60%" /></picture>
 
 <div align="center">
 
@@ -117,7 +123,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-<img src="./assets/h-craft.svg" alt="How I Build" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-craft-light.svg" /><img src="./assets/h-craft.svg" alt="How I Build" width="60%" /></picture>
 
 <div align="center">
 
@@ -134,7 +140,7 @@ My work is measured by outcomes: administrative workload reduced, page loads fas
 
 <br/>
 
-<img src="./assets/h-projects.svg" alt="Selected Projects" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-projects-light.svg" /><img src="./assets/h-projects.svg" alt="Selected Projects" width="60%" /></picture>
 
 <table>
 <tr>
@@ -365,7 +371,7 @@ Open-source **Chen-notation** ERD generator from structured input.
 
 <br/>
 
-<img src="./assets/h-activity.svg" alt="GitHub Activity" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-activity-light.svg" /><img src="./assets/h-activity.svg" alt="GitHub Activity" width="60%" /></picture>
 
 <div align="center">
 
@@ -390,7 +396,7 @@ Open-source **Chen-notation** ERD generator from structured input.
 
 <br/>
 
-<img src="./assets/h-contact.svg" alt="Let's Build Together" width="60%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-contact-light.svg" /><img src="./assets/h-contact.svg" alt="Let's Build Together" width="60%" /></picture>
 
 ```text
 Status        Open to full-time remote, contract, and freelance

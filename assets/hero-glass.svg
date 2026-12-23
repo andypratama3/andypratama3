@@ -46,23 +46,23 @@
       <animate attributeName="cx" values="160;220;160" dur="11s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="cy" values="60;100;60" dur="9s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="r" values="130;152;130" dur="7s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#7c3aed;#6d28d9;#8b5cf6;#7c3aed" dur="12s" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#7c3aed;#d946ef;#4f46e5;#06b6d4;#7c3aed" dur="14s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
     <circle cx="780" cy="250" r="160" fill="#d946ef" opacity="0.70" filter="url(#blurSoft)">
       <animate attributeName="cx" values="780;710;780" dur="13s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.70;0.92;0.70" dur="8s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="r" values="160;188;160" dur="9s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#d946ef;#c026d3;#a855f7;#d946ef" dur="14s" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#ec4899;#a855f7;#3b82f6;#22d3ee;#ec4899" dur="16s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
     <circle cx="500" cy="20" r="120" fill="#4f46e5" opacity="0.65" filter="url(#blurSoft)">
       <animate attributeName="cx" values="500;570;500" dur="15s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.65;0.85;0.65" dur="10s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#4f46e5;#6366f1;#7c3aed;#4f46e5" dur="13s" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#06b6d4;#7c3aed;#f472b6;#6366f1;#06b6d4" dur="15s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
     <circle cx="860" cy="80" r="95" fill="#a855f7" opacity="0.65" filter="url(#blurSoft)">
       <animate attributeName="cy" values="80;150;80" dur="10s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
       <animate attributeName="r" values="95;122;95" dur="8s" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#a855f7;#c084fc;#8b5cf6;#a855f7" dur="11s" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#a855f7;#22d3ee;#ec4899;#8b5cf6;#a855f7" dur="13s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/>
     </circle>
   </g>
 
