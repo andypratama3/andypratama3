@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer+%C2%B7+Web+%C2%B7+Mobile+%C2%B7+AI;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;I+ship+systems+that+run+in+production." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Andy+Pratama+%F0%9F%91%8B;Software+Engineer+%C2%B7+Web+%C2%B7+Mobile+%C2%B7+AI;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+PHP+8;I+ship+systems+that+run+in+production." alt="Typing SVG" />
 
 <br/>
 
